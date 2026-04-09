@@ -53,7 +53,7 @@ playwright install chromium
 TOKEN = "ВАШ_ТОКЕН_ОТ_BOTFATHER"
 ```
 
-> Получить токен можна у [@BotFather](https://t.me/BotFather)
+> Получить токен можно у [@BotFather](https://t.me/BotFather)
 
 ### 4. Запусти бота
 
